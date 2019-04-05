@@ -264,8 +264,8 @@ For additions/comments/discussion, please use the [https://lists.sunet.se/listin
 | 
 |-
 | Mail
-| E-post
-| 
+| Postadress
+| För e-post används konsekvent email.
 |-
 | Mailing list
 | E-postlista
